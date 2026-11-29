@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-29T03:34:31Z",
+  "last_updated": "2026-11-29T08:27:01Z",
   "season": "2025-26",
   "series": [
     {
@@ -113,9 +113,9 @@
       "conference": "West",
       "feeds_into": "WS1",
       "top_team": {
-        "abbr": "HOU",
+        "abbr": "MEM",
         "seed": 4,
-        "name": "Houston Rockets"
+        "name": "Memphis Grizzlies"
       },
       "bottom_team": {
         "abbr": "MIN",
@@ -134,9 +134,9 @@
       "conference": "West",
       "feeds_into": "WS2",
       "top_team": {
-        "abbr": "MEM",
+        "abbr": "HOU",
         "seed": 3,
-        "name": "Memphis Grizzlies"
+        "name": "Houston Rockets"
       },
       "bottom_team": {
         "abbr": "POR",
