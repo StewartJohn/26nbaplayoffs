@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-29T17:31:03Z",
+  "last_updated": "2026-11-30T04:01:19Z",
   "season": "2025-26",
   "series": [
     {
@@ -13,9 +13,9 @@
         "name": "Philadelphia 76ers"
       },
       "bottom_team": {
-        "abbr": "ORL",
+        "abbr": "CLE",
         "seed": 8,
-        "name": "Orlando Magic"
+        "name": "Cleveland Cavaliers"
       },
       "top_wins": 0,
       "bottom_wins": 0,
@@ -29,14 +29,14 @@
       "conference": "East",
       "feeds_into": "ES1",
       "top_team": {
-        "abbr": "BOS",
+        "abbr": "MIA",
         "seed": 4,
-        "name": "Boston Celtics"
+        "name": "Miami Heat"
       },
       "bottom_team": {
-        "abbr": "NYK",
+        "abbr": "BOS",
         "seed": 5,
-        "name": "New York Knicks"
+        "name": "Boston Celtics"
       },
       "top_wins": 0,
       "bottom_wins": 0,
@@ -55,9 +55,9 @@
         "name": "Detroit Pistons"
       },
       "bottom_team": {
-        "abbr": "MIA",
+        "abbr": "NYK",
         "seed": 6,
-        "name": "Miami Heat"
+        "name": "New York Knicks"
       },
       "top_wins": 0,
       "bottom_wins": 0,
@@ -76,9 +76,9 @@
         "name": "Atlanta Hawks"
       },
       "bottom_team": {
-        "abbr": "CLE",
+        "abbr": "ORL",
         "seed": 7,
-        "name": "Cleveland Cavaliers"
+        "name": "Orlando Magic"
       },
       "top_wins": 0,
       "bottom_wins": 0,
@@ -97,9 +97,9 @@
         "name": "San Antonio Spurs"
       },
       "bottom_team": {
-        "abbr": "DAL",
+        "abbr": "DEN",
         "seed": 8,
-        "name": "Dallas Mavericks"
+        "name": "Denver Nuggets"
       },
       "top_wins": 0,
       "bottom_wins": 0,
@@ -160,9 +160,9 @@
         "name": "Los Angeles Lakers"
       },
       "bottom_team": {
-        "abbr": "DEN",
+        "abbr": "DAL",
         "seed": 7,
-        "name": "Denver Nuggets"
+        "name": "Dallas Mavericks"
       },
       "top_wins": 0,
       "bottom_wins": 0,
