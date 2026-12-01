@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-30T22:11:27Z",
+  "last_updated": "2026-12-01T11:35:31Z",
   "season": "2025-26",
   "series": [
     {
@@ -134,9 +134,9 @@
       "conference": "West",
       "feeds_into": "WS2",
       "top_team": {
-        "abbr": "HOU",
+        "abbr": "LAL",
         "seed": 3,
-        "name": "Houston Rockets"
+        "name": "Los Angeles Lakers"
       },
       "bottom_team": {
         "abbr": "POR",
@@ -155,9 +155,9 @@
       "conference": "West",
       "feeds_into": "WS2",
       "top_team": {
-        "abbr": "LAL",
+        "abbr": "HOU",
         "seed": 2,
-        "name": "Los Angeles Lakers"
+        "name": "Houston Rockets"
       },
       "bottom_team": {
         "abbr": "DAL",
