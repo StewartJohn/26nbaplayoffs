@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-03T01:50:01Z",
+  "last_updated": "2026-12-03T11:04:41Z",
   "season": "2025-26",
   "series": [
     {
@@ -29,14 +29,14 @@
       "conference": "East",
       "feeds_into": "ES1",
       "top_team": {
-        "abbr": "ATL",
+        "abbr": "BOS",
         "seed": 4,
-        "name": "Atlanta Hawks"
+        "name": "Boston Celtics"
       },
       "bottom_team": {
-        "abbr": "BOS",
+        "abbr": "ATL",
         "seed": 5,
-        "name": "Boston Celtics"
+        "name": "Atlanta Hawks"
       },
       "top_wins": 0,
       "bottom_wins": 0,
@@ -50,9 +50,9 @@
       "conference": "East",
       "feeds_into": "ES2",
       "top_team": {
-        "abbr": "DET",
+        "abbr": "MIA",
         "seed": 3,
-        "name": "Detroit Pistons"
+        "name": "Miami Heat"
       },
       "bottom_team": {
         "abbr": "NYK",
@@ -71,20 +71,20 @@
       "conference": "East",
       "feeds_into": "ES2",
       "top_team": {
-        "abbr": "MIA",
+        "abbr": "DET",
         "seed": 2,
-        "name": "Miami Heat"
+        "name": "Detroit Pistons"
       },
       "bottom_team": {
         "abbr": "ORL",
         "seed": 7,
         "name": "Orlando Magic"
       },
-      "top_wins": 0,
-      "bottom_wins": 0,
-      "winner": null,
-      "games_played": 0,
-      "status": "not_started"
+      "top_wins": 4,
+      "bottom_wins": 3,
+      "winner": "DET",
+      "games_played": 7,
+      "status": "complete"
     },
     {
       "id": "W1",
@@ -92,9 +92,9 @@
       "conference": "West",
       "feeds_into": "WS1",
       "top_team": {
-        "abbr": "HOU",
+        "abbr": "SAS",
         "seed": 1,
-        "name": "Houston Rockets"
+        "name": "San Antonio Spurs"
       },
       "bottom_team": {
         "abbr": "DEN",
@@ -118,9 +118,9 @@
         "name": "Minnesota Timberwolves"
       },
       "bottom_team": {
-        "abbr": "MEM",
+        "abbr": "POR",
         "seed": 5,
-        "name": "Memphis Grizzlies"
+        "name": "Portland Trail Blazers"
       },
       "top_wins": 0,
       "bottom_wins": 0,
@@ -139,9 +139,9 @@
         "name": "Los Angeles Lakers"
       },
       "bottom_team": {
-        "abbr": "POR",
+        "abbr": "MEM",
         "seed": 6,
-        "name": "Portland Trail Blazers"
+        "name": "Memphis Grizzlies"
       },
       "top_wins": 0,
       "bottom_wins": 0,
@@ -155,9 +155,9 @@
       "conference": "West",
       "feeds_into": "WS2",
       "top_team": {
-        "abbr": "SAS",
+        "abbr": "HOU",
         "seed": 2,
-        "name": "San Antonio Spurs"
+        "name": "Houston Rockets"
       },
       "bottom_team": {
         "abbr": "DAL",
