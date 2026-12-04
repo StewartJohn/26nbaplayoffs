@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-04T01:51:44Z",
+  "last_updated": "2026-12-04T04:00:30Z",
   "season": "2025-26",
   "series": [
     {
@@ -50,9 +50,9 @@
       "conference": "East",
       "feeds_into": "ES2",
       "top_team": {
-        "abbr": "MIA",
+        "abbr": "DET",
         "seed": 3,
-        "name": "Miami Heat"
+        "name": "Detroit Pistons"
       },
       "bottom_team": {
         "abbr": "NYK",
@@ -71,20 +71,20 @@
       "conference": "East",
       "feeds_into": "ES2",
       "top_team": {
-        "abbr": "DET",
+        "abbr": "MIA",
         "seed": 2,
-        "name": "Detroit Pistons"
+        "name": "Miami Heat"
       },
       "bottom_team": {
         "abbr": "ORL",
         "seed": 7,
         "name": "Orlando Magic"
       },
-      "top_wins": 4,
-      "bottom_wins": 3,
-      "winner": "DET",
-      "games_played": 7,
-      "status": "complete"
+      "top_wins": 0,
+      "bottom_wins": 0,
+      "winner": null,
+      "games_played": 0,
+      "status": "not_started"
     },
     {
       "id": "W1",
