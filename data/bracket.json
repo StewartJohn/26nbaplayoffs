@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-05T04:09:10Z",
+  "last_updated": "2026-12-05T08:53:02Z",
   "season": "2025-26",
   "series": [
     {
@@ -97,9 +97,9 @@
         "name": "San Antonio Spurs"
       },
       "bottom_team": {
-        "abbr": "DEN",
+        "abbr": "DAL",
         "seed": 8,
-        "name": "Denver Nuggets"
+        "name": "Dallas Mavericks"
       },
       "top_wins": 0,
       "bottom_wins": 0,
@@ -160,9 +160,9 @@
         "name": "Houston Rockets"
       },
       "bottom_team": {
-        "abbr": "DAL",
+        "abbr": "DEN",
         "seed": 7,
-        "name": "Dallas Mavericks"
+        "name": "Denver Nuggets"
       },
       "top_wins": 0,
       "bottom_wins": 0,
