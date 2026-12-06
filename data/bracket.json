@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-06T03:44:30Z",
+  "last_updated": "2026-12-06T08:39:04Z",
   "season": "2025-26",
   "series": [
     {
@@ -118,9 +118,9 @@
         "name": "Minnesota Timberwolves"
       },
       "bottom_team": {
-        "abbr": "POR",
+        "abbr": "MEM",
         "seed": 5,
-        "name": "Portland Trail Blazers"
+        "name": "Memphis Grizzlies"
       },
       "top_wins": 0,
       "bottom_wins": 0,
@@ -139,9 +139,9 @@
         "name": "Los Angeles Lakers"
       },
       "bottom_team": {
-        "abbr": "MEM",
+        "abbr": "POR",
         "seed": 6,
-        "name": "Memphis Grizzlies"
+        "name": "Portland Trail Blazers"
       },
       "top_wins": 0,
       "bottom_wins": 0,
