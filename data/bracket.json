@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-05T17:51:00Z",
+  "last_updated": "2026-12-06T03:44:30Z",
   "season": "2025-26",
   "series": [
     {
@@ -34,9 +34,9 @@
         "name": "Atlanta Hawks"
       },
       "bottom_team": {
-        "abbr": "BOS",
+        "abbr": "DET",
         "seed": 5,
-        "name": "Boston Celtics"
+        "name": "Detroit Pistons"
       },
       "top_wins": 0,
       "bottom_wins": 0,
@@ -50,9 +50,9 @@
       "conference": "East",
       "feeds_into": "ES2",
       "top_team": {
-        "abbr": "DET",
+        "abbr": "BOS",
         "seed": 3,
-        "name": "Detroit Pistons"
+        "name": "Boston Celtics"
       },
       "bottom_team": {
         "abbr": "NYK",
