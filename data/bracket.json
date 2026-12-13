@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-13T01:00:08Z",
+  "last_updated": "2026-12-13T09:56:11Z",
   "season": "2025-26",
   "series": [
     {
@@ -50,14 +50,14 @@
       "conference": "East",
       "feeds_into": "ES2",
       "top_team": {
-        "abbr": "MIA",
+        "abbr": "BOS",
         "seed": 3,
-        "name": "Miami Heat"
+        "name": "Boston Celtics"
       },
       "bottom_team": {
-        "abbr": "NYK",
+        "abbr": "ORL",
         "seed": 6,
-        "name": "New York Knicks"
+        "name": "Orlando Magic"
       },
       "top_wins": 0,
       "bottom_wins": 0,
@@ -71,14 +71,14 @@
       "conference": "East",
       "feeds_into": "ES2",
       "top_team": {
-        "abbr": "BOS",
+        "abbr": "MIA",
         "seed": 2,
-        "name": "Boston Celtics"
+        "name": "Miami Heat"
       },
       "bottom_team": {
-        "abbr": "ORL",
+        "abbr": "NYK",
         "seed": 7,
-        "name": "Orlando Magic"
+        "name": "New York Knicks"
       },
       "top_wins": 0,
       "bottom_wins": 0,
@@ -97,9 +97,9 @@
         "name": "San Antonio Spurs"
       },
       "bottom_team": {
-        "abbr": "GSW",
+        "abbr": "DAL",
         "seed": 8,
-        "name": "Golden State Warriors"
+        "name": "Dallas Mavericks"
       },
       "top_wins": 0,
       "bottom_wins": 0,
@@ -160,9 +160,9 @@
         "name": "Houston Rockets"
       },
       "bottom_team": {
-        "abbr": "DAL",
+        "abbr": "GSW",
         "seed": 7,
-        "name": "Dallas Mavericks"
+        "name": "Golden State Warriors"
       },
       "top_wins": 0,
       "bottom_wins": 0,
