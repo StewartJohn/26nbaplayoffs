@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-14T18:46:52Z",
+  "last_updated": "2026-12-15T06:21:40Z",
   "season": "2025-26",
   "series": [
     {
@@ -8,9 +8,9 @@
       "conference": "East",
       "feeds_into": "ES1",
       "top_team": {
-        "abbr": "PHI",
+        "abbr": "BOS",
         "seed": 1,
-        "name": "Philadelphia 76ers"
+        "name": "Boston Celtics"
       },
       "bottom_team": {
         "abbr": "TOR",
@@ -50,9 +50,9 @@
       "conference": "East",
       "feeds_into": "ES2",
       "top_team": {
-        "abbr": "MIA",
+        "abbr": "PHI",
         "seed": 3,
-        "name": "Miami Heat"
+        "name": "Philadelphia 76ers"
       },
       "bottom_team": {
         "abbr": "ORL",
@@ -71,9 +71,9 @@
       "conference": "East",
       "feeds_into": "ES2",
       "top_team": {
-        "abbr": "BOS",
+        "abbr": "MIA",
         "seed": 2,
-        "name": "Boston Celtics"
+        "name": "Miami Heat"
       },
       "bottom_team": {
         "abbr": "NYK",
@@ -97,9 +97,9 @@
         "name": "San Antonio Spurs"
       },
       "bottom_team": {
-        "abbr": "DAL",
+        "abbr": "DEN",
         "seed": 8,
-        "name": "Dallas Mavericks"
+        "name": "Denver Nuggets"
       },
       "top_wins": 0,
       "bottom_wins": 0,
@@ -113,9 +113,9 @@
       "conference": "West",
       "feeds_into": "WS1",
       "top_team": {
-        "abbr": "MIN",
+        "abbr": "HOU",
         "seed": 4,
-        "name": "Minnesota Timberwolves"
+        "name": "Houston Rockets"
       },
       "bottom_team": {
         "abbr": "MEM",
@@ -134,9 +134,9 @@
       "conference": "West",
       "feeds_into": "WS2",
       "top_team": {
-        "abbr": "LAL",
+        "abbr": "MIN",
         "seed": 3,
-        "name": "Los Angeles Lakers"
+        "name": "Minnesota Timberwolves"
       },
       "bottom_team": {
         "abbr": "POR",
@@ -155,14 +155,14 @@
       "conference": "West",
       "feeds_into": "WS2",
       "top_team": {
-        "abbr": "HOU",
+        "abbr": "LAL",
         "seed": 2,
-        "name": "Houston Rockets"
+        "name": "Los Angeles Lakers"
       },
       "bottom_team": {
-        "abbr": "GSW",
+        "abbr": "DAL",
         "seed": 7,
-        "name": "Golden State Warriors"
+        "name": "Dallas Mavericks"
       },
       "top_wins": 0,
       "bottom_wins": 0,
