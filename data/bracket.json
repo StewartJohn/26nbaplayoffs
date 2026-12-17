@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-17T03:07:01Z",
+  "last_updated": "2026-12-17T06:58:23Z",
   "season": "2025-26",
   "series": [
     {
@@ -13,9 +13,9 @@
         "name": "Boston Celtics"
       },
       "bottom_team": {
-        "abbr": "IND",
+        "abbr": "CHI",
         "seed": 8,
-        "name": "Indiana Pacers"
+        "name": "Chicago Bulls"
       },
       "top_wins": 0,
       "bottom_wins": 0,
@@ -50,9 +50,9 @@
       "conference": "East",
       "feeds_into": "ES2",
       "top_team": {
-        "abbr": "PHI",
+        "abbr": "MIA",
         "seed": 3,
-        "name": "Philadelphia 76ers"
+        "name": "Miami Heat"
       },
       "bottom_team": {
         "abbr": "NYK",
@@ -60,10 +60,10 @@
         "name": "New York Knicks"
       },
       "top_wins": 0,
-      "bottom_wins": 4,
-      "winner": "NYK",
-      "games_played": 4,
-      "status": "complete"
+      "bottom_wins": 0,
+      "winner": null,
+      "games_played": 0,
+      "status": "not_started"
     },
     {
       "id": "E4",
@@ -71,9 +71,9 @@
       "conference": "East",
       "feeds_into": "ES2",
       "top_team": {
-        "abbr": "MIA",
+        "abbr": "PHI",
         "seed": 2,
-        "name": "Miami Heat"
+        "name": "Philadelphia 76ers"
       },
       "bottom_team": {
         "abbr": "ORL",
@@ -113,9 +113,9 @@
       "conference": "West",
       "feeds_into": "WS1",
       "top_team": {
-        "abbr": "HOU",
+        "abbr": "MIN",
         "seed": 4,
-        "name": "Houston Rockets"
+        "name": "Minnesota Timberwolves"
       },
       "bottom_team": {
         "abbr": "MEM",
@@ -134,9 +134,9 @@
       "conference": "West",
       "feeds_into": "WS2",
       "top_team": {
-        "abbr": "MIN",
+        "abbr": "HOU",
         "seed": 3,
-        "name": "Minnesota Timberwolves"
+        "name": "Houston Rockets"
       },
       "bottom_team": {
         "abbr": "DAL",
