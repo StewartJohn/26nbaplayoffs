@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-19T01:56:47Z",
+  "last_updated": "2026-12-19T05:59:41Z",
   "season": "2025-26",
   "series": [
     {
@@ -55,9 +55,9 @@
         "name": "Miami Heat"
       },
       "bottom_team": {
-        "abbr": "NYK",
+        "abbr": "ORL",
         "seed": 6,
-        "name": "New York Knicks"
+        "name": "Orlando Magic"
       },
       "top_wins": 0,
       "bottom_wins": 0,
@@ -76,15 +76,15 @@
         "name": "Philadelphia 76ers"
       },
       "bottom_team": {
-        "abbr": "ORL",
+        "abbr": "NYK",
         "seed": 7,
-        "name": "Orlando Magic"
+        "name": "New York Knicks"
       },
       "top_wins": 0,
-      "bottom_wins": 0,
-      "winner": null,
-      "games_played": 0,
-      "status": "not_started"
+      "bottom_wins": 4,
+      "winner": "NYK",
+      "games_played": 4,
+      "status": "complete"
     },
     {
       "id": "W1",
