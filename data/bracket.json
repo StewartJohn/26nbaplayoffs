@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-21T18:45:19Z",
+  "last_updated": "2026-12-22T03:43:40Z",
   "season": "2025-26",
   "series": [
     {
@@ -13,9 +13,9 @@
         "name": "Boston Celtics"
       },
       "bottom_team": {
-        "abbr": "TOR",
+        "abbr": "CLE",
         "seed": 8,
-        "name": "Toronto Raptors"
+        "name": "Cleveland Cavaliers"
       },
       "top_wins": 0,
       "bottom_wins": 0,
@@ -50,14 +50,14 @@
       "conference": "East",
       "feeds_into": "ES2",
       "top_team": {
-        "abbr": "MIA",
+        "abbr": "PHI",
         "seed": 3,
-        "name": "Miami Heat"
+        "name": "Philadelphia 76ers"
       },
       "bottom_team": {
-        "abbr": "NYK",
+        "abbr": "ORL",
         "seed": 6,
-        "name": "New York Knicks"
+        "name": "Orlando Magic"
       },
       "top_wins": 0,
       "bottom_wins": 0,
@@ -71,14 +71,14 @@
       "conference": "East",
       "feeds_into": "ES2",
       "top_team": {
-        "abbr": "PHI",
+        "abbr": "MIA",
         "seed": 2,
-        "name": "Philadelphia 76ers"
+        "name": "Miami Heat"
       },
       "bottom_team": {
-        "abbr": "ORL",
+        "abbr": "NYK",
         "seed": 7,
-        "name": "Orlando Magic"
+        "name": "New York Knicks"
       },
       "top_wins": 0,
       "bottom_wins": 0,
@@ -139,9 +139,9 @@
         "name": "Houston Rockets"
       },
       "bottom_team": {
-        "abbr": "POR",
+        "abbr": "DAL",
         "seed": 6,
-        "name": "Portland Trail Blazers"
+        "name": "Dallas Mavericks"
       },
       "top_wins": 0,
       "bottom_wins": 0,
@@ -160,9 +160,9 @@
         "name": "Los Angeles Lakers"
       },
       "bottom_team": {
-        "abbr": "DAL",
+        "abbr": "POR",
         "seed": 7,
-        "name": "Dallas Mavericks"
+        "name": "Portland Trail Blazers"
       },
       "top_wins": 0,
       "bottom_wins": 0,
