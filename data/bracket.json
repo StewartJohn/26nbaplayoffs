@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-24T03:03:20Z",
+  "last_updated": "2026-12-24T07:11:49Z",
   "season": "2025-26",
   "series": [
     {
@@ -97,15 +97,15 @@
         "name": "San Antonio Spurs"
       },
       "bottom_team": {
-        "abbr": "DEN",
+        "abbr": "POR",
         "seed": 8,
-        "name": "Denver Nuggets"
+        "name": "Portland Trail Blazers"
       },
-      "top_wins": 0,
-      "bottom_wins": 0,
-      "winner": null,
-      "games_played": 0,
-      "status": "not_started"
+      "top_wins": 4,
+      "bottom_wins": 1,
+      "winner": "SAS",
+      "games_played": 5,
+      "status": "complete"
     },
     {
       "id": "W2",
@@ -160,9 +160,9 @@
         "name": "Los Angeles Lakers"
       },
       "bottom_team": {
-        "abbr": "POR",
+        "abbr": "DEN",
         "seed": 7,
-        "name": "Portland Trail Blazers"
+        "name": "Denver Nuggets"
       },
       "top_wins": 0,
       "bottom_wins": 0,
