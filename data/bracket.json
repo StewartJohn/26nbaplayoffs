@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-25T16:22:13Z",
+  "last_updated": "2026-12-26T02:48:43Z",
   "season": "2025-26",
   "series": [
     {
@@ -50,9 +50,9 @@
       "conference": "East",
       "feeds_into": "ES2",
       "top_team": {
-        "abbr": "PHI",
+        "abbr": "MIA",
         "seed": 3,
-        "name": "Philadelphia 76ers"
+        "name": "Miami Heat"
       },
       "bottom_team": {
         "abbr": "ORL",
@@ -71,9 +71,9 @@
       "conference": "East",
       "feeds_into": "ES2",
       "top_team": {
-        "abbr": "MIA",
+        "abbr": "PHI",
         "seed": 2,
-        "name": "Miami Heat"
+        "name": "Philadelphia 76ers"
       },
       "bottom_team": {
         "abbr": "NYK",
@@ -81,10 +81,10 @@
         "name": "New York Knicks"
       },
       "top_wins": 0,
-      "bottom_wins": 0,
-      "winner": null,
-      "games_played": 0,
-      "status": "not_started"
+      "bottom_wins": 4,
+      "winner": "NYK",
+      "games_played": 4,
+      "status": "complete"
     },
     {
       "id": "W1",
