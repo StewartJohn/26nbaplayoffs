@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-27T02:21:27Z",
+  "last_updated": "2026-12-27T06:56:45Z",
   "season": "2025-26",
   "series": [
     {
@@ -113,14 +113,14 @@
       "conference": "West",
       "feeds_into": "WS1",
       "top_team": {
-        "abbr": "MIN",
+        "abbr": "MEM",
         "seed": 4,
-        "name": "Minnesota Timberwolves"
+        "name": "Memphis Grizzlies"
       },
       "bottom_team": {
-        "abbr": "MEM",
+        "abbr": "MIN",
         "seed": 5,
-        "name": "Memphis Grizzlies"
+        "name": "Minnesota Timberwolves"
       },
       "top_wins": 0,
       "bottom_wins": 0,
