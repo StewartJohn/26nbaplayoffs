@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-27T15:57:46Z",
+  "last_updated": "2026-12-28T02:43:13Z",
   "season": "2025-26",
   "series": [
     {
@@ -29,14 +29,14 @@
       "conference": "East",
       "feeds_into": "ES1",
       "top_team": {
-        "abbr": "ATL",
+        "abbr": "DET",
         "seed": 4,
-        "name": "Atlanta Hawks"
+        "name": "Detroit Pistons"
       },
       "bottom_team": {
-        "abbr": "DET",
+        "abbr": "ATL",
         "seed": 5,
-        "name": "Detroit Pistons"
+        "name": "Atlanta Hawks"
       },
       "top_wins": 0,
       "bottom_wins": 0,
@@ -97,14 +97,14 @@
         "name": "San Antonio Spurs"
       },
       "bottom_team": {
-        "abbr": "POR",
+        "abbr": "OKC",
         "seed": 8,
-        "name": "Portland Trail Blazers"
+        "name": "Oklahoma City Thunder"
       },
       "top_wins": 4,
-      "bottom_wins": 1,
+      "bottom_wins": 3,
       "winner": "SAS",
-      "games_played": 5,
+      "games_played": 7,
       "status": "complete"
     },
     {
