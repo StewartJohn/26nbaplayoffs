@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-30T03:18:53Z",
+  "last_updated": "2026-12-30T07:44:24Z",
   "season": "2025-26",
   "series": [
     {
@@ -118,9 +118,9 @@
         "name": "Minnesota Timberwolves"
       },
       "bottom_team": {
-        "abbr": "MEM",
+        "abbr": "DAL",
         "seed": 5,
-        "name": "Memphis Grizzlies"
+        "name": "Dallas Mavericks"
       },
       "top_wins": 0,
       "bottom_wins": 0,
@@ -139,9 +139,9 @@
         "name": "Houston Rockets"
       },
       "bottom_team": {
-        "abbr": "DAL",
+        "abbr": "MEM",
         "seed": 6,
-        "name": "Dallas Mavericks"
+        "name": "Memphis Grizzlies"
       },
       "top_wins": 0,
       "bottom_wins": 0,
