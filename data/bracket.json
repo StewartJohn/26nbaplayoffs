@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-31T17:02:07Z",
+  "last_updated": "2027-01-01T03:37:00Z",
   "season": "2025-26",
   "series": [
     {
@@ -113,14 +113,14 @@
       "conference": "West",
       "feeds_into": "WS1",
       "top_team": {
-        "abbr": "MIN",
+        "abbr": "DAL",
         "seed": 4,
-        "name": "Minnesota Timberwolves"
+        "name": "Dallas Mavericks"
       },
       "bottom_team": {
-        "abbr": "DAL",
+        "abbr": "MIN",
         "seed": 5,
-        "name": "Dallas Mavericks"
+        "name": "Minnesota Timberwolves"
       },
       "top_wins": 0,
       "bottom_wins": 0,
