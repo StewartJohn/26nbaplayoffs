@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-01T17:12:51Z",
+  "last_updated": "2027-01-02T03:11:59Z",
   "season": "2025-26",
   "series": [
     {
@@ -29,9 +29,9 @@
       "conference": "East",
       "feeds_into": "ES1",
       "top_team": {
-        "abbr": "DET",
+        "abbr": "ATL",
         "seed": 4,
-        "name": "Detroit Pistons"
+        "name": "Atlanta Hawks"
       },
       "bottom_team": {
         "abbr": "MIA",
@@ -50,20 +50,20 @@
       "conference": "East",
       "feeds_into": "ES2",
       "top_team": {
-        "abbr": "ATL",
+        "abbr": "DET",
         "seed": 3,
-        "name": "Atlanta Hawks"
+        "name": "Detroit Pistons"
       },
       "bottom_team": {
         "abbr": "ORL",
         "seed": 6,
         "name": "Orlando Magic"
       },
-      "top_wins": 0,
-      "bottom_wins": 0,
-      "winner": null,
-      "games_played": 0,
-      "status": "not_started"
+      "top_wins": 4,
+      "bottom_wins": 3,
+      "winner": "DET",
+      "games_played": 7,
+      "status": "complete"
     },
     {
       "id": "E4",
@@ -188,8 +188,16 @@
       "round": 2,
       "conference": "East",
       "feeds_into": "EF",
-      "top_team": null,
-      "bottom_team": null,
+      "top_team": {
+        "abbr": "DET",
+        "seed": 3,
+        "name": "Detroit Pistons"
+      },
+      "bottom_team": {
+        "abbr": "NYK",
+        "seed": 7,
+        "name": "New York Knicks"
+      },
       "top_wins": 0,
       "bottom_wins": 0,
       "winner": null,
